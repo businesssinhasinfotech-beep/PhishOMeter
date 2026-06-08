@@ -28,6 +28,6 @@
     "tesseract.js": "^4.1.4"
   },
   "engines": {
-    "node": ">=16"
+    "node": ">=18"
   }
 }
