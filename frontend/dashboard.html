@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhishOMeter | Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="dashboard">
+  <div class="profile-drawer" id="profileDrawer">
+    <button class="drawer-close" id="profileDrawerClose" aria-label="Close profile drawer">&times;</button>
+    <div class="drawer-title">User Profile</div>
+    <div class="drawer-content">
+      <p class="drawer-user">Signed in as <strong>PhishOMeter User</strong></p>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="scan-email.html">Scan Email</a>
+      <a href="scan-email-id.html">Scan Email ID</a>
+      <a href="scan-url.html">Scan URL</a>
+      <a href="scan-sms.html">Scan SMS</a>
+      <a href="scan-social.html">Scan Social Media</a>
+      <a href="scan-screenshot.html">Computer Vision</a>
+      <a href="scan-phone-ip.html">Phone & IP</a>
+      <a href="training.html">Employee Training</a>
+      <a href="scan-results.html">Latest Result</a>
+    </div>
+  </div>
+  <header class="topnav">
+    <a class="topnav-logo" href="dashboard.html">PhishOMeter</a>
+    <nav class="topnav-links">
+      <a href="dashboard.html">Home</a>
+      <a href="scan-email.html">Email</a>
+      <a href="scan-email-id.html">Email ID</a>
+      <a href="scan-url.html">URL</a>
+      <a href="scan-sms.html">SMS</a>
+      <a href="scan-social.html">Social</a>
+      <a href="scan-screenshot.html">Vision</a>
+      <a href="scan-phone-ip.html">Phone & IP</a>
+      <a href="training.html">Training</a>
+      <a href="scan-results.html">Results</a>
+    </nav>
+    <button class="profile-button" id="profileButton" aria-label="Open profile drawer">
+      <span class="profile-avatar">U</span>
+      <span>Profile</span>
+    </button>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand">PhishOMeter</span>
+        <span>Focused phishing protection</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-link active" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="scan-email.html">Scan Email Content</a>
+        <a class="nav-link" href="scan-email-id.html">Scan Email ID</a>
+        <a class="nav-link" href="scan-url.html">Scan URL</a>
+        <a class="nav-link" href="scan-sms.html">Scan SMS</a>
+        <a class="nav-link" href="scan-social.html">Scan Social Media</a>
+        <a class="nav-link" href="scan-screenshot.html">Computer Vision</a>
+        <a class="nav-link" href="scan-phone-ip.html">Phone & IP</a>
+        <a class="nav-link" href="training.html">Employee Training</a>
+        <a class="nav-link" href="scan-results.html">Latest Result</a>
+      </nav>
+    </aside>
+    <main class="panel-wrapper">
+      <header class="topbar home-topbar">
+        <div>
+          <span class="brand">PhishOMeter</span>
+          <span class="brand-tag">Dashboard overview and quick access to every scan page</span>
+        </div>
+      </header>
+      <section class="panel">
+        <div class="section-header">
+          <div>
+            <h2>User Dashboard</h2>
+            <p>Review scan activity, phishing totals, and detection trends.</p>
+          </div>
+        </div>
+        <div id="pageAlert" class="result-summary">Loading dashboard metrics…</div>
+        <div class="dashboard-panel">
+          <div class="stat-card">
+            <span class="stat-label">Total messages scanned</span>
+            <strong id="totalScanned">0</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Phishing detected</span>
+            <strong id="phishingDetected">0</strong>
+          </div>
+          <div class="stat-card">
+            <span class="stat-label">Detection accuracy</span>
+            <strong id="detectionAccuracy">0%</strong>
+          </div>
+        </div>
+        <div class="section-header" style="margin-top: 32px;">
+          <div>
+            <h2>Ready to scan</h2>
+            <p>Choose any dedicated page to start analyzing email, screenshot, SMS, or social media content.</p>
+          </div>
+        </div>
+        <div class="dashboard-panel">
+          <div style="width:100%">
+            <div style="display:flex;gap:10px;align-items:center;margin-bottom:10px">
+              <label for="scanTimeSearch" style="display:block;color:var(--muted);font-weight:700">Search scans</label>
+              <input id="scanTimeSearch" type="text" placeholder="e.g., 10:20 AM or email id" style="flex:1;padding:10px;border-radius:10px;border:1px solid rgba(148,163,184,0.06);background:transparent;color:inherit" />
+              <select id="scanSort" style="padding:8px;border-radius:8px;background:transparent;border:1px solid rgba(148,163,184,0.06)">
+                <option value="newest">Newest</option>
+                <option value="oldest">Oldest</option>
+              </select>
+              <label style="display:flex;align-items:center;gap:8px;color:var(--muted);font-weight:600;margin-left:6px"><input id="timeFormatToggle" type="checkbox"/>24h</label>
+              <button id="clearHistoryBtn" class="file-upload-button" style="margin-left:6px;padding:8px 12px">Clear history</button>
+            </div>
+            <div id="scanHistoryContainer" style="margin-top:8px;display:grid;gap:10px"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

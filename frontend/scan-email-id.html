@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PhishOMeter | Scan Email ID</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="scan-email-id">
+  <div class="profile-drawer" id="profileDrawer">
+    <button class="drawer-close" id="profileDrawerClose" aria-label="Close profile drawer">&times;</button>
+    <div class="drawer-title">User Profile</div>
+    <div class="drawer-content">
+      <p class="drawer-user">Signed in as <strong>PhishOMeter User</strong></p>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="scan-email.html">Scan Email</a>
+      <a href="scan-email-id.html">Scan Email ID</a>
+      <a href="scan-url.html">Scan URL</a>
+      <a href="scan-sms.html">Scan SMS</a>
+      <a href="scan-social.html">Scan Social Media</a>
+      <a href="scan-screenshot.html">Computer Vision</a>
+      <a href="scan-phone-ip.html">Phone & IP</a>
+      <a href="training.html">Employee Training</a>
+      <a href="scan-results.html">Latest Result</a>
+    </div>
+  </div>
+  <header class="topnav">
+    <a class="topnav-logo" href="dashboard.html">PhishOMeter</a>
+    <nav class="topnav-links">
+      <a href="dashboard.html">Home</a>
+      <a href="scan-email.html">Email</a>
+      <a href="scan-email-id.html">Email ID</a>
+      <a href="scan-url.html">URL</a>
+      <a href="scan-sms.html">SMS</a>
+      <a href="scan-social.html">Social</a>
+      <a href="scan-phone-ip.html">Phone & IP</a>
+      <a href="training.html">Training</a>
+      <a href="scan-results.html">Results</a>
+    </nav>
+    <button class="profile-button" id="profileButton" aria-label="Open profile drawer">
+      <span class="profile-avatar">U</span>
+      <span>Profile</span>
+    </button>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand">PhishOMeter</span>
+        <span>Scan email address</span>
+      </div>
+      <nav class="sidebar-nav">
+        <a class="nav-link" href="dashboard.html">Dashboard</a>
+        <a class="nav-link" href="scan-email.html">Scan Email Content</a>
+        <a class="nav-link active" href="scan-email-id.html">Scan Email ID</a>
+        <a class="nav-link" href="scan-url.html">Scan URL</a>
+        <a class="nav-link" href="scan-sms.html">Scan SMS</a>
+        <a class="nav-link" href="scan-social.html">Scan Social Media</a>
+        <a class="nav-link" href="scan-screenshot.html">Computer Vision</a>
+        <a class="nav-link" href="scan-phone-ip.html">Phone & IP</a>
+        <a class="nav-link" href="training.html">Employee Training</a>
+        <a class="nav-link" href="scan-results.html">Latest Result</a>
+      </nav>
+    </aside>
+    <main class="panel-wrapper">
+      <header class="topbar home-topbar">
+        <div>
+          <span class="brand">Scan Email ID</span>
+          <span class="brand-tag">Analyze a sender address for domain risks and suspicious patterns.</span>
+        </div>
+      </header>
+      <section class="panel">
+        <div class="section-header">
+          <div>
+            <h2>Scan Email Address</h2>
+            <p>Enter an address to quickly evaluate whether the sender domain and address look suspicious.</p>
+          </div>
+        </div>
+        <div id="pageAlert" class="result-summary">Enter an email and scan. Results open on the dedicated result page.</div>
+        <input id="emailIdInput" type="text" placeholder="example@domain.com" />
+        <p class="helper-text">Example: support@secure-bank.com or admin@accounts-update.info</p>
+        <button id="scanEmailIdBtn">Scan Email ID</button>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
